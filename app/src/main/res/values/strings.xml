@@ -1,3 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Yirinskiy29</string>
+    <string name="title_date_time">Дата и время</string>
+    <string name="btn_pick_date">Выбрать дату</string>
+    <string name="btn_pick_time">Выбрать время</string>
+    <string name="btn_open_dialog_activity">Диалоги (Задание 3)</string>
+
+    <string name="title_dialog">Ввод данных</string>
+    <string name="hint_dialog_input">Введите текст</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_open_dialog">Открыть диалог</string>
+    <string name="result_placeholder">Результат появится здесь</string>
+    <string name="result_prefix">Получено: </string>
+    <string name="initial_dialog_text">БеБебЕ</string>
 </resources>
